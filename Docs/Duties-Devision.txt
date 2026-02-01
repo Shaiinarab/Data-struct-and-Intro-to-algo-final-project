@@ -1,0 +1,30 @@
+Project: Queue & Stack Simulation (OOP, Modular Design)
+
+This project was developed as a collaborative academic effort. Responsibilities were divided clearly to ensure clean architecture, correctness, and usability.
+
+1. Shahin Arab – Project Director & Prompt Engineer
+   - Defined the overall project vision and scope.
+   - Designed the system behavior and interaction logic.
+   - Guided architectural decisions and ensured alignment with OOP principles.
+   - Coordinated team workflow and integrated components.
+   - Assisted in documentation structure and analytical reporting.
+
+2. Sara Nasiri Shoja – Software Structure & Architecture Designer
+   - Designed the modular architecture of the system.
+   - Defined separation of concerns between core containers, managers, CLI, and GUI.
+   - Planned error handling strategy and exception hierarchy.
+   - Ensured extensibility and maintainability of the codebase.
+
+3. Yekta Mehrpour – Core Implementation & Coding
+   - Implemented Queue and Stack data structures.
+   - Developed PrintQueueManager and BrowserBackSimulator logic.
+   - Implemented models using immutable dataclasses.
+   - Wrote unit tests for queue and stack systems using pytest.
+
+4. Fatemeh Kouhi – UI Development & Testing
+   - Designed and implemented the Tkinter-based graphical user interface.
+   - Integrated GUI with backend systems.
+   - Tested application behavior across normal and edge cases.
+   - Verified user-facing messages and error dialogs.
+
+All team members collaborated on reviewing logic, testing edge cases, and refining the final submission.
